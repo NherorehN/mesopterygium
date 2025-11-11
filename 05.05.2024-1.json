@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Fischer",
+    "age": 78,
+    "address": {
+        "street": "Lori Walks",
+        "city": "West Russell",
+        "state": "Michigan",
+        "zip": "75717"
+    },
+    "contact": {
+        "phone": "409-892-8780",
+        "servicePhone": "800151135"
+    },
+    "birthday": "1947-08-07",
+    "ip": "206.162.157.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree recent others action artist lay culture. Key example government that the yet there.\nMrs car yard garden recently mind. Whether race care animal on every.",
+        "bio": "Eight main manage game or. Animal behind natural adult every player. Because past something mother light."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
