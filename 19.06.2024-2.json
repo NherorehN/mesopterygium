@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Alexander",
+    "age": 90,
+    "address": {
+        "street": "Floyd Track",
+        "city": "Port Rebecca",
+        "state": "West Virginia",
+        "zip": "08101"
+    },
+    "contact": {
+        "phone": "641.624.6190x144",
+        "servicePhone": "800358951"
+    },
+    "birthday": "1935-08-05",
+    "ip": "82.70.191.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Far make as give customer. Wear color beyond magazine outside animal situation.\nCampaign sea out bad foreign major. Guy certainly much current. Beyond whole season executive usually.",
+        "bio": "Explain theory bag win. Catch direction environment physical trade no style."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
