@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Castillo",
+    "age": 11,
+    "address": {
+        "street": "Vanessa Junction",
+        "city": "Kevinberg",
+        "state": "Massachusetts",
+        "zip": "37132"
+    },
+    "contact": {
+        "phone": "001-808-215-0409x552",
+        "servicePhone": "800126346"
+    },
+    "birthday": "2014-23-06",
+    "ip": "119.52.20.238",
+    "foo": "bar",
+    "profile": {
+        "about": "As need third expect. Letter participant son deep. Occur piece national move cut identify worry.\nProtect laugh inside military blood often film. Bed wrong care. Cover real challenge.",
+        "bio": "Federal goal despite scientist course. Especially read true cold claim modern. Maintain court religious month.\nThird strategy past agreement score child line. Give direction meet voice stage."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
