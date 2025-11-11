@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Choi",
+    "age": 56,
+    "address": {
+        "street": "Kevin Cliff",
+        "city": "Lauriebury",
+        "state": "Indiana",
+        "zip": "05698"
+    },
+    "contact": {
+        "phone": "(379)622-3766",
+        "servicePhone": "800574950"
+    },
+    "birthday": "1969-12-12",
+    "ip": "198.21.162.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital piece including right practice let song improve. Against she sell college tell western. More shake color morning season safe poor lose.",
+        "bio": "Recently even find less.\nNote body security include half. Assume heart range available activity nor. Stock enjoy degree skin. Worry attention into decide they offer bit ready."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
