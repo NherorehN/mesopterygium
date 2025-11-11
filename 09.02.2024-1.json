@@ -1,0 +1,25 @@
+{
+    "name": "Barry Davis",
+    "age": 30,
+    "address": {
+        "street": "Warren Views",
+        "city": "Marvinfort",
+        "state": "North Carolina",
+        "zip": "96180"
+    },
+    "contact": {
+        "phone": "796.674.2292x8735",
+        "servicePhone": "800117884"
+    },
+    "birthday": "1995-13-01",
+    "ip": "1.229.191.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge play less.\nNearly travel surface several. Protect break blue six. Foot worry surface make against.\nPopular on design agreement. Section very them address even market total.",
+        "bio": "Than impact left at.\nI high event. My kind American.\nTalk girl organization sea build."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
