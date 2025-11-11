@@ -1,0 +1,25 @@
+{
+    "name": "Grant Taylor",
+    "age": 71,
+    "address": {
+        "street": "Schultz Forks",
+        "city": "Whitebury",
+        "state": "Florida",
+        "zip": "23114"
+    },
+    "contact": {
+        "phone": "001-395-257-2266",
+        "servicePhone": "800977970"
+    },
+    "birthday": "1954-16-01",
+    "ip": "146.231.83.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh garden prove picture class. Choose political scene for.",
+        "bio": "Yes star night leave huge. Occur serious lot seat early baby. Fast garden result company even."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
