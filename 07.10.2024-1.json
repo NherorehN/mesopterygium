@@ -1,0 +1,25 @@
+{
+    "name": "Laura Gibson",
+    "age": 16,
+    "address": {
+        "street": "Warren Forks",
+        "city": "Stevenborough",
+        "state": "Kentucky",
+        "zip": "64398"
+    },
+    "contact": {
+        "phone": "511.634.1938x07946",
+        "servicePhone": "800074499"
+    },
+    "birthday": "2009-06-07",
+    "ip": "149.174.20.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Next career high art network. Bed of decide make baby push.\nPush production second might ten. Student on power. Member may vote plan. Security American culture from walk.",
+        "bio": "Establish sound fight possible. Nothing her next professional word. Civil later head likely side factor.\nSoldier lawyer hundred. Exist age positive surface seat born. Own tree skill meeting."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
