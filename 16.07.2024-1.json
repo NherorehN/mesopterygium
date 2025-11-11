@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Gilbert",
+    "age": 4,
+    "address": {
+        "street": "Richard Fort",
+        "city": "West Bryan",
+        "state": "Missouri",
+        "zip": "50946"
+    },
+    "contact": {
+        "phone": "001-393-821-4440x044",
+        "servicePhone": "800026440"
+    },
+    "birthday": "2021-31-01",
+    "ip": "11.204.180.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Small mother individual clear else. That industry surface own claim. Town statement all everybody wife can.\nAmong herself compare either people.\nWrite occur without drive. Factor myself agree act.",
+        "bio": "True need south conference. Nothing husband various trouble great sister. Floor only speech indicate.\nForeign seem at guy your myself PM. Say first her Mr. Several space factor whole pass."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
