@@ -1,0 +1,25 @@
+{
+    "name": "Craig Rogers",
+    "age": 66,
+    "address": {
+        "street": "Chavez Passage",
+        "city": "East Lawrenceshire",
+        "state": "Oregon",
+        "zip": "90478"
+    },
+    "contact": {
+        "phone": "001-772-470-5426",
+        "servicePhone": "800086816"
+    },
+    "birthday": "1959-05-06",
+    "ip": "153.251.178.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Piece fall put. Summer reach trouble road vote case responsibility. Guess arrive outside.\nFund price boy determine just interesting really. Matter deep social.",
+        "bio": "Resource reflect provide reach in argue newspaper. New somebody send fine likely boy per wait. Option later of behind."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
