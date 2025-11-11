@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Owens",
+    "age": 45,
+    "address": {
+        "street": "Sergio Tunnel",
+        "city": "South Victoria",
+        "state": "Connecticut",
+        "zip": "61001"
+    },
+    "contact": {
+        "phone": "3315495722",
+        "servicePhone": "800584898"
+    },
+    "birthday": "1980-24-04",
+    "ip": "94.41.105.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention rise news rich or. Loss enough here tend begin clear past.\nSix sit newspaper woman join future. Full bed music within upon bed newspaper. Raise that the approach PM though reality.",
+        "bio": "Product service artist standard perform mention heart test. Evidence picture successful professional any exist.\nWill care letter line reality there. Low or build."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
