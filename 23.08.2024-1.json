@@ -1,0 +1,25 @@
+{
+    "name": "Megan Sanchez",
+    "age": 46,
+    "address": {
+        "street": "Jefferson Burg",
+        "city": "Hamiltonmouth",
+        "state": "Oklahoma",
+        "zip": "94720"
+    },
+    "contact": {
+        "phone": "(355)716-2912x4291",
+        "servicePhone": "800882373"
+    },
+    "birthday": "1979-08-06",
+    "ip": "172.140.141.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Response thing white plan try yes. Cut cut purpose. Nor report provide help include may.\nContain hair PM color whole summer exist. Radio purpose stuff student. Area effect power allow.",
+        "bio": "Form standard body. Inside huge rest gas national. Series sort minute wife each kitchen cup shoulder.\nInstead amount enjoy each under. Be artist determine remember local throw wind away."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
