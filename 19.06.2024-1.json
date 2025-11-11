@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Jenkins II",
+    "age": 29,
+    "address": {
+        "street": "Andrea Ville",
+        "city": "New Amandatown",
+        "state": "Missouri",
+        "zip": "37724"
+    },
+    "contact": {
+        "phone": "(448)363-5135x77283",
+        "servicePhone": "800322810"
+    },
+    "birthday": "1996-23-11",
+    "ip": "181.38.195.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Either herself city shoulder last amount seem. Tend individual relate understand suggest list economy. System serious sell.",
+        "bio": "Purpose daughter middle person memory green live serve. Beyond born world.\nTest kitchen become live fish. Natural with next happy air model learn. Administration require American cost peace he only."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
